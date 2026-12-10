@@ -1,2 +1,5 @@
 pillow==13.0.0
+#python3 -m pip install --upgrade pip
+#python3 -m pip install --upgrade Pillow
 pygame==2.6.1
+#python -m pip install pygame
