@@ -13,28 +13,53 @@
 # Add tkinter GUI -->
 
 import tkinter as tk
+def pop_up():
+    window = tk.Tk()
+    window.geometry("300x200")
 
-window = tk.Tk()
-window.geometry("300x200")
+    tk.Label(window, text="Top", bg="lightblue").pack(fill="x")
+    tk.Label(window, text="Middle", bg="lightgreen").pack(fill="both", expand=True)
+    tk.Label(window, text="Bottom", bg="lightpink").pack(fill="x")
 
-tk.Label(window, text="Top", bg="lightblue").pack(fill="x")
-tk.Label(window, text="Middle", bg="lightgreen").pack(fill="both", expand=True)
-tk.Label(window, text="Bottom", bg="lightpink").pack(fill="x")
+    window.mainloop()
 
-window.mainloop()
+    button_row = tk.Frame(window)
+    button_row.pack(pady=10)
+pop_up()
 
-button_row = tk.Frame(window)
-button_row.pack(pady=10)
 
-label = tk.Label(
-    window,
-    text="Welcome!",
-    font=("Arial", 18, "bold"),
-    fg="white",          # text color
-    bg="#2b6cb0",        # background color
-    padx=20, pady=10,    # space inside the label
-)
-label.pack(pady=10)
+pygame.mixer.music.load() 
+
+# def beautification():
+# beautification()
+
+# def music_pieces():
+# music_pieces()
+
+# def art():
+# art()
+
+#def usage():
+#usage()
+
+
+
+
+
+
+
+
+
+
+# label = tk.Label(
+#     window,
+#     text="Welcome!",
+#     font=("Arial", 18, "bold"),
+#     fg="white",          # text color
+#     bg="#2b6cb0",        # background color
+#     padx=20, pady=10,    # space inside the label
+# )
+# label.pack(pady=10)
 
 
 # pygame.mixer.music.load()
