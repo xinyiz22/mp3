@@ -1,5 +1,4 @@
-# <!-- In this project you will be leveraging two libraries in Python to create a
-# music player. You will need to download 3 mp3 files and Album Art into
+# <!--leveraging two libraries in Python download 3 mp3 files and Album Art into
 # your python project.
 # Then you will do the following
 # -Create a playlist data structure to hold the song location, information and
@@ -11,6 +10,8 @@
 # EXTENSION
 # Make new file copy code over
 # Add tkinter GUI -->
+
+
 import pygame 
 from pygame import mixer
 mixer.init()
@@ -20,7 +21,7 @@ def play(filename):
     mixer.music.play()
     while mixer.music.get_busy() == True:
         continue
-play("weathergirl.mp3")
+play("roses.mp3")
 #Ctrl-c to cancel
 
 
@@ -57,50 +58,3 @@ pop_up()
 
 #def usage():
 #usage()
-
-
-
-
-
-
-
-
-
-
-# label = tk.Label(
-#     window,
-#     text="Welcome!",
-#     font=("Arial", 18, "bold"),
-#     fg="white",          # text color
-#     bg="#2b6cb0",        # background color
-#     padx=20, pady=10,    # space inside the label
-# )
-# label.pack(pady=10)
-
-
-# pygame.mixer.music.load()
-# load(filename) 
-# load(fileobj, namehint="")
-
-# tk.Button(button_row, text="OK").pack(side="left", padx=5)
-# tk.Button(button_row, text="Cancel").pack(side="left", padx=5)
-
-
-
-# import tkinter as tk
-
-# window = tk.Tk()
-# window.title("Sign Up")
-
-# tk.Label(window, text="Name:").grid(row=0, column=0, sticky="e", padx=5, pady=5)
-# name_entry = tk.Entry(window)
-# name_entry.grid(row=0, column=1, padx=5, pady=5)
-
-# tk.Label(window, text="Email:").grid(row=1, column=0, sticky="e", padx=5, pady=5)
-# email_entry = tk.Entry(window)
-# email_entry.grid(row=1, column=1, padx=5, pady=5)
-
-# tk.Button(window, text="Submit").grid(row=2, column=0, columnspan=2, pady=10)
-
-# window.mainloop()
-
