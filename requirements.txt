@@ -4,4 +4,4 @@ pillow==13.0.0
 pygame==2.6.1
 #python -m pip install pygame
 
-#only pygame-ce downloaded currently
+#both downloaded currently

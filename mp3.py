@@ -21,23 +21,23 @@ def play(filename):
     mixer.music.play()
     while mixer.music.get_busy() == True:
         continue
-play("roses.mp3")
+play("rotten_miracle.mp3")
 #Ctrl-c to cancel
 
 
-def pop_up():
-    window = tk.Tk()
-    window.geometry("300x200")
+# def pop_up():
+#     window = tk.Tk()
+#     window.geometry("300x200")
 
-    tk.Label(window, text="Top", bg="lightblue").pack(fill="x")
-    tk.Label(window, text="Middle", bg="lightgreen").pack(fill="both", expand=True)
-    tk.Label(window, text="Bottom", bg="lightpink").pack(fill="x")
+#     tk.Label(window, text="Top", bg="lightblue").pack(fill="x")
+#     tk.Label(window, text="Middle", bg="lightgreen").pack(fill="both", expand=True)
+#     tk.Label(window, text="Bottom", bg="lightpink").pack(fill="x")
 
-    window.mainloop()
+#     window.mainloop()
 
-    button_row = tk.Frame(window)
-    button_row.pack(pady=10)
-pop_up()
+#     button_row = tk.Frame(window)
+#     button_row.pack(pady=10)
+# pop_up()
 
 
 
