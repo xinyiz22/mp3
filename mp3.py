@@ -24,7 +24,6 @@ def play(filename):
 play("rotten_miracle.mp3")
 #Ctrl-c to cancel
 
-
 # def pop_up():
 #     window = tk.Tk()
 #     window.geometry("300x200")

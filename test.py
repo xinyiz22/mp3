@@ -1,36 +1,61 @@
-import tkinter as tk
+# import tkinter as tk
 
-window = tk.Tk()
-window.title("Sign Up")
-window.configure(bg="#e8eef7")
-window.geometry("320x260")
+# window = tk.Tk()
+# window.title("Sign Up")
+# window.configure(bg="#e8eef7")
+# window.geometry("320x260")
 
-# --- pack() is used for the window's own widgets ---
-title = tk.Label(
-    window, text="Join the Club",
-    font=("Arial", 18, "bold"), fg="#1a365d", bg="#e8eef7",
-)
-title.pack(pady=(15, 5))
+# # --- pack() is used for the window's own widgets ---
+# title = tk.Label(
+#     window, text="Join the Club",
+#     font=("Arial", 18, "bold"), fg="#1a365d", bg="#e8eef7",
+# )
+# title.pack(pady=(15, 5))
 
-card = tk.Frame(window, bg="white", relief="groove", bd=2)
-card.pack(padx=20, pady=10, fill="x")
+# card = tk.Frame(window, bg="white", relief="groove", bd=2)
+# card.pack(padx=20, pady=10, fill="x")
 
-# --- grid() is used inside the card (a different container) ---
-tk.Label(card, text="Name:", bg="white").grid(row=0, column=0, sticky="e", padx=8, pady=8)
-name_entry = tk.Entry(card, width=22)
-name_entry.grid(row=0, column=1, padx=8, pady=8)
+# # --- grid() is used inside the card (a different container) ---
+# tk.Label(card, text="Name:", bg="white").grid(row=0, column=0, sticky="e", padx=8, pady=8)
+# name_entry = tk.Entry(card, width=22)
+# name_entry.grid(row=0, column=1, padx=8, pady=8)
 
-tk.Label(card, text="Email:", bg="white").grid(row=1, column=0, sticky="e", padx=8, pady=8)
-email_entry = tk.Entry(card, width=22)
-email_entry.grid(row=1, column=1, padx=8, pady=8)
+# tk.Label(card, text="Email:", bg="white").grid(row=1, column=0, sticky="e", padx=8, pady=8)
+# email_entry = tk.Entry(card, width=22)
+# email_entry.grid(row=1, column=1, padx=8, pady=8)
 
-submit = tk.Button(
-    window, text="Submit",
-    font=("Arial", 12, "bold"),
-    bg="#2b6cb0", fg="white",
-    activebackground="#1a4a80", activeforeground="white",
-    cursor="hand2", padx=20, pady=4,
-)
-submit.pack(pady=10)
+# submit = tk.Button(
+#     window, text="Submit",
+#     font=("Arial", 12, "bold"),
+#     bg="#2b6cb0", fg="white",
+#     activebackground="#1a4a80", activeforeground="white",
+#     cursor="hand2", padx=20, pady=4,
+# )
+# submit.pack(pady=10)
 
-window.mainloop()
+# window.mainloop()
+
+# import PIL
+# from PIL import Image
+# PIL.ImageShow.show(vanity.Image, ["vanity.png"])
+
+
+# from PIL import Image
+# im = Image.open("vanity.png")
+
+
+import os, sys
+from PIL import Image
+
+for infile in sys.argv[1:]:
+    f, e = os.path.splitext(infile)
+    outfile = f + ".jpg"
+    if infile != outfile:
+        try:
+            with Image.open(infile) as im:
+                im.save(outfile)
+        except OSError:
+            print("cannot convert", infile)
+
+# PIL.ImageShow.show(image: Image.Image, title: str | None = None, **options: Any) → bool[source]
+# Display a given image.
